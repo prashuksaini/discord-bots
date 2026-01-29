@@ -23,7 +23,7 @@ async def on_message(message):
 
     # check if any trigger is in message
     if any(trigger in message.content.lower() for trigger in laugh_triggers):
-        await message.channel.send("Why are you laughing? 🤨")
+        await message.channel.send("Why are you laughing? GAY 🤨")
 
 # ===== RUN BOT =====
 client.run(os.getenv("LAUGH_TOKEN"))
