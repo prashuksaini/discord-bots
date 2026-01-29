@@ -3,4 +3,7 @@ import subprocess
 subprocess.Popen(["python", "bot.py"])
 subprocess.Popen(["python", "LaughPolice.py"])
 
-input("Bots are running...")
+# Keep the script alive forever
+import time
+while True:
+    time.sleep(60)
